@@ -6,7 +6,7 @@ export const contactsData = {
     facebook: '#',
     linkedIn: 'https://www.linkedin.com/in/joshua-gatehi-ndung-u-9a1b4a1b6/',
     twitter: '#',
-    stackOverflow: '##',
+    stackOverflow: '#',
     leetcode: "#",
     devUsername: "joshuandungu"
 }
