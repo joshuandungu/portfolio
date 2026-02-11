@@ -4,7 +4,7 @@ export const contactsData = {
     address: '20303, Ol-Kalou, Nyandarua County, Kenya',
     github: 'https://github.com/joshuandungu',
     facebook: '#',
-    linkedIn: '#',
+    linkedIn: 'https://www.linkedin.com/in/joshua-gatehi-ndung-u-9a1b4a1b6/',
     twitter: '#',
     stackOverflow: '##',
     leetcode: "#",
